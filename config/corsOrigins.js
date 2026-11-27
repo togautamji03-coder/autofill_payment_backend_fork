@@ -23,7 +23,7 @@ const extensionOrigins = [
     'chrome-extension://lhghfoiipdnmiocphdedmafdgbooipbn',
     'chrome-extension://kbdoffljfmfbgmlnplfljnjbloangbpc',
     'chrome-extension://pilkgjlhagjnimphinnaclailoogihlk',
-  // 'chrome-extension://PASTE_EXTENSION_ID_17',
+    'chrome-extension://ibldaoocedohbpmhdgojibokhanfgelm',
   // 'chrome-extension://PASTE_EXTENSION_ID_18',
   // 'chrome-extension://PASTE_EXTENSION_ID_19',
   // 'chrome-extension://PASTE_EXTENSION_ID_20',
